@@ -1,0 +1,58 @@
+[2025-04-05 22:47:41] Processing order 250405-1467 for garv
+[2025-04-05 22:47:41] Moving robot from (8,8) to (2,1)
+[2025-04-05 22:47:47] Picking 2 of phone from A1-01
+[2025-04-05 22:47:48] Moving robot from (2,1) to (8,8)
+[2025-04-05 22:47:55] Delivering order 250405-1467 to station
+[2025-04-05 22:47:57] Finished processing order 250405-1467 with status: Completed
+[2025-04-05 22:47:57] Processing order 250405-1467 for garv
+[2025-04-05 22:47:57] Moving robot from (8,8) to (2,1)
+[2025-04-05 22:48:03] Picking 2 of phone from A1-01
+[2025-04-05 22:48:05] Moving robot from (2,1) to (8,8)
+[2025-04-05 22:48:11] Delivering order 250405-1467 to station
+[2025-04-05 22:48:13] Finished processing order 250405-1467 with status: Completed
+[2025-04-05 22:48:13] Processing order 250405-1467 for garv
+[2025-04-05 22:48:13] Out of stock: phone
+[2025-04-05 22:48:13] Finished processing order 250405-1467 with status: Partially Fulfilled
+[2025-04-05 22:48:13] Processing order 250405-1467 for garv
+[2025-04-05 22:48:13] Out of stock: phone
+[2025-04-05 22:48:13] Finished processing order 250405-1467 with status: Partially Fulfilled
+[2025-04-06 15:23:32] Processing order 250406-1467 for SACHITYA 
+[2025-04-06 15:23:32] Moving robot from (8,8) to (2,1)
+[2025-04-06 15:23:38] Picking 1 of phone from A1-01
+[2025-04-06 15:23:39] Moving robot from (2,1) to (8,8)
+[2025-04-06 15:23:46] Delivering order 250406-1467 to station
+[2025-04-06 15:23:48] Moving robot from (8,8) to (2,1)
+[2025-04-06 15:23:55] Picking 2 of laptop from B1-02
+[2025-04-06 15:23:56] Moving robot from (2,1) to (8,8)
+[2025-04-06 15:24:02] Delivering order 250406-1467 to station
+[2025-04-06 15:24:04] Moving robot from (8,8) to (2,1)
+[2025-04-06 15:24:11] Picking 6 of MOUSE from C1-05
+[2025-04-06 15:24:12] Moving robot from (2,1) to (8,8)
+[2025-04-06 15:24:19] Delivering order 250406-1467 to station
+[2025-04-06 15:24:21] Finished processing order 250406-1467 with status: Completed
+[2025-04-06 15:30:32] Processing order 250406-1467 for GARV
+[2025-04-06 15:30:32] Moving robot from (8,8) to (2,1)
+[2025-04-06 15:30:39] Picking 1 of MOUSE from C1-05
+[2025-04-06 15:30:40] Moving robot from (2,1) to (8,8)
+[2025-04-06 15:30:46] Delivering order 250406-1467 to station
+[2025-04-06 15:30:48] Finished processing order 250406-1467 with status: Completed
+[2025-04-06 15:37:11] Processing order 250406-1467 for GARV
+[2025-04-06 15:37:11] Moving robot from (8,8) to (2,1)
+[2025-04-06 15:37:17] Picking 1 of MOUSE from C1-05
+[2025-04-06 15:37:18] Moving robot from (2,1) to (8,8)
+[2025-04-06 15:37:25] Delivering order 250406-1467 to station
+[2025-04-06 15:37:27] Finished processing order 250406-1467 with status: Completed
+[2025-04-06 15:37:42] Error: Failed to update inventory file
+[2025-04-06 15:40:16] Processing order 250406-1467
+[2025-04-06 15:40:16] Product MOUSE located at C3-05 (coordinates: 6,3)
+[2025-04-06 15:40:16] Moving robot from (8,8) to (6,3)
+[2025-04-06 15:40:19] Picking 1 of MOUSE from C3-05
+[2025-04-06 15:40:20] Moving robot from (6,3) to (8,8)
+[2025-04-06 15:40:24] Delivering order 250406-1467 to station
+[2025-04-06 15:42:54] Error: Failed to update inventory file
+[2025-04-06 17:58:46] No pending orders to process
+[2025-04-06 18:03:29] Processing order 250406-1467
+[2025-04-06 18:03:29] Invalid location length: "3
+[2025-04-06 18:03:29] Invalid location for MOUSE: "3
+[2025-04-06 18:04:01] Error: Failed to update inventory file
+[2025-04-06 18:04:44] Error: Failed to update inventory file

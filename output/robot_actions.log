@@ -1,0 +1,84 @@
+[2025-04-06 17:27:55] System initialized at 2025-04-06 17:27:55
+[2025-04-06 19:00:06] System initialized. 0 items in inventory, 0 orders loaded.
+[2025-04-06 19:24:36] Inventory saved successfully
+[2025-04-06 19:40:10] System initialized. 2 items in inventory, 0 orders loaded.
+[2025-04-06 19:42:49] System initialized. 2 items in inventory, 0 orders loaded.
+[2025-04-06 19:44:52] Inventory saved successfully
+[2025-04-06 19:45:01] System initialized. 2 items in inventory, 0 orders loaded.
+[2025-04-06 19:58:24] Inventory saved successfully
+[2025-04-06 19:58:33] System initialized. 2 items in inventory, 0 orders loaded.
+[2025-04-06 19:58:42] Inventory saved successfully
+[2025-04-06 19:59:18] System initialized. 2 items in inventory, 1 orders loaded.
+[2025-04-06 19:59:31] Inventory saved successfully
+[2025-04-06 20:02:48] System initialized. 2 items in inventory, 1 orders loaded.
+Moving to (1,4)
+ Picking 2 PHONE
+Moving to (2,1)
+ Delivered 2 PHONE
+Moving to (4,6)
+ Picking 1 LAPTOP
+Moving to (2,1)
+ Delivered 1 LAPTOP
+Finished order 250406-1467 - Status: Completed
+[2025-04-06 20:03:08] Processed 1 orders.
+[2025-04-06 22:28:39] System initialized. 2 items in inventory, 2 orders loaded.
+Moving to (1,4)
+ Picking 2 PHONE
+Moving to (2,1)
+ Delivered 2 PHONE
+Moving to (4,6)
+ Picking 1 LAPTOP
+Moving to (2,1)
+ Delivered 1 LAPTOP
+Finished order 250406-1467 - Status: Completed
+Moving to (1,4)
+ Picking 2 PHONE
+Moving to (2,1)
+ Delivered 2 PHONE
+Moving to (4,6)
+ Picking 1 LAPTOP
+Moving to (2,1)
+ Delivered 1 LAPTOP
+Finished order 250406-1467 - Status: Completed
+[2025-04-06 22:29:23] Processed 2 orders.
+[2025-04-06 22:29:49] Inventory saved successfully
+[2025-04-10 17:50:31] System initialized. 2 items in inventory, 1 orders loaded.
+[2025-04-14 12:30:50] System initialized. 2 items in inventory, 1 orders loaded.
+[2025-04-17 10:18:34] System initialized. 5 items in inventory, 2 orders loaded.
+Moving to (1,4)
+ Picking 1 IPHONE 16 PRO
+Moving to (2,1)
+ Delivered 1 IPHONE 16 PRO
+Moving to (2,4)
+ Picking 1 MACBOOK
+Moving to (2,1)
+ Delivered 1 MACBOOK
+Finished order 250417-1467 - Status: Completed
+[2025-04-17 10:18:51] Processed 1 orders.
+[2025-04-17 10:18:56] Inventory saved successfully
+[2025-04-17 12:02:48] System initialized. 5 items in inventory, 2 orders loaded.
+[2025-04-17 12:03:58] System initialized. 5 items in inventory, 2 orders loaded.
+[2025-04-17 12:04:04] Inventory saved successfully
+[2025-04-17 12:06:34] System initialized. 5 items in inventory, 3 orders loaded.
+Moving to (1,6)
+ Picking 1 IPHONE
+Moving to (2,1)
+ Delivered 1 IPHONE
+Moving to (2,6)
+ Picking 1 APPLE WATCH
+Moving to (2,1)
+ Delivered 1 APPLE WATCH
+Finished order 250417-1467 - Status: Completed
+[2025-04-17 12:07:06] Processed 1 orders.
+[2025-04-17 12:07:14] Inventory saved successfully
+[2025-04-20 13:53:36] System initialized. 6 items in inventory, 3 orders loaded.
+Moving to (1,4)
+ Picking 1 IPHONE 16 PRO
+Moving to (2,1)
+ Delivered 1 IPHONE 16 PRO
+Moving to (2,6)
+ Picking 2 APPLE WATCH
+Moving to (2,1)
+ Delivered 2 APPLE WATCH
+Finished order 250420-1467 - Status: Completed
+[2025-04-20 13:54:52] Processed 1 orders.
